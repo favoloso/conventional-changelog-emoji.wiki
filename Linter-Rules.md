@@ -1,5 +1,3 @@
-# Linter Configuration
-
 Default configuration is provided as blueprint:
 
 ```js
