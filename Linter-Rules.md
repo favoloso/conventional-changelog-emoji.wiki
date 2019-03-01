@@ -1,4 +1,4 @@
-# Linter Rules
+# Linter Configuration
 
 Default configuration is provided as blueprint:
 
